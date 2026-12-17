@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0189-rotate-array) |
 | [0233-number-of-digit-one](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0233-number-of-digit-one) |
 | [0268-missing-number](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0268-missing-number) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0233-number-of-digit-one](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0233-number-of-digit-one) |
