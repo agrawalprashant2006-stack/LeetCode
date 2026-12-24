@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0189-rotate-array) |
 | [0233-number-of-digit-one](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0233-number-of-digit-one) |
 | [0268-missing-number](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0319-bulb-switcher) |
 | [0633-sum-of-square-numbers](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0728-self-dividing-numbers](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [0738-monotone-increasing-digits](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0738-monotone-increasing-digits) |
@@ -467,4 +468,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4006-count-valid-prefixes](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/4006-count-valid-prefixes) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/agrawalprashant2006-stack/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
